@@ -57,7 +57,7 @@
 **方式一：直接从 GitHub 运行**
 
 ```bash
-uvx --from git+https://github.com/BeenLi/mcp-eastmoney mcp-eastmoney
+uvx --from git+https://github.com/siliconhiker/mcp-eastmoney mcp-eastmoney
 ```
 
 > ⚠️ 这个包没有发布到 PyPI，`uvx mcp-eastmoney` / `pip install mcp-eastmoney` 找不到它，请用上面的 git 地址安装。依赖里锁定了 `mcp<2`：mcp 2.x 去掉了本项目用的装饰器接口，装到 2.x 会启动即崩溃。
@@ -65,7 +65,7 @@ uvx --from git+https://github.com/BeenLi/mcp-eastmoney mcp-eastmoney
 **方式二：克隆到本地（便于自己修改）**
 
 ```bash
-git clone https://github.com/BeenLi/mcp-eastmoney ~/Developer/selfhosted/mcp-eastmoney
+git clone https://github.com/siliconhiker/mcp-eastmoney ~/Developer/selfhosted/mcp-eastmoney
 cd ~/Developer/selfhosted/mcp-eastmoney
 uv sync
 uv run python tests/test_mcp_protocol.py   # 应列出 13 个工具
@@ -80,7 +80,7 @@ uv run python tests/test_mcp_protocol.py   # 应列出 13 个工具
   "mcpServers": {
     "eastmoney": {
       "command": "uvx",
-      "args": ["--from", "git+https://github.com/BeenLi/mcp-eastmoney", "mcp-eastmoney"]
+      "args": ["--from", "git+https://github.com/siliconhiker/mcp-eastmoney", "mcp-eastmoney"]
     }
   }
 }
@@ -101,7 +101,7 @@ uv run python tests/test_mcp_protocol.py   # 应列出 13 个工具
 
 Claude Desktop 找不到 `uv` / `uvx` 时，把 `command` 换成 `which uv` 输出的完整路径。改完按 ⌘Q 完全退出再打开。需要走代理时可以加 `"env": {"HTTPS_PROXY": "http://127.0.0.1:7897"}`。
 
-Claude Code 用户：`claude mcp add eastmoney -- uvx --from git+https://github.com/BeenLi/mcp-eastmoney mcp-eastmoney`
+Claude Code 用户：`claude mcp add eastmoney -- uvx --from git+https://github.com/siliconhiker/mcp-eastmoney mcp-eastmoney`
 
 ### 💬 使用示例
 
@@ -181,7 +181,7 @@ This is a fork of [27dream/mcp-eastmoney](https://github.com/27dream/mcp-eastmon
 ### 🚀 Quick Start
 
 ```bash
-uvx --from git+https://github.com/BeenLi/mcp-eastmoney mcp-eastmoney
+uvx --from git+https://github.com/siliconhiker/mcp-eastmoney mcp-eastmoney
 ```
 
 Claude Desktop config:
@@ -191,7 +191,7 @@ Claude Desktop config:
   "mcpServers": {
     "eastmoney": {
       "command": "uvx",
-      "args": ["--from", "git+https://github.com/BeenLi/mcp-eastmoney", "mcp-eastmoney"]
+      "args": ["--from", "git+https://github.com/siliconhiker/mcp-eastmoney", "mcp-eastmoney"]
     }
   }
 }
